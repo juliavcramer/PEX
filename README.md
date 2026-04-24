@@ -54,12 +54,9 @@ As this project started in 2021, python version and package versions were not up
     enter your username and password for DrugBank database else your cant download them. <br>
     save the file as "config_downloads.ini"
 
-7. Download the experimental data, the Interactome Data and the data where the respective version cannot be accessed via archives (HGNC and NCBI) from the supplement and paste them in the 'input' folder in your directory directly. <br>
+7. Download the experimental data, the Interactome Data and the data where the respective version cannot be accessed via archives (HGNC and NCBI) from zenodo.org (DOI: 10.5281/zenodo.19710584) and paste them in the 'input' folder in your directory directly. <br>
    
-    create folder named 'input' in your root directory (same as you set in the config_path.ini) <br>
-
-    link/to/server <br>
-    link/to/supplements 
+    create folder named 'input' in your root directory (same as you set in the config_path.ini) and store the provided files from zenodo there <br>
 
 8.  Adjust the two mapping databases from NCBI and HGNC, unfortunately these databases have no archive, so the used dataview is provided on the server see 7. 
    
